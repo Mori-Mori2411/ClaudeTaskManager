@@ -19,14 +19,14 @@ Claude と作っているものの **要件定義・進捗・設計・決定事�
 
 > 今の内容をまとめ帳に記録して
 
-と頼むと、Claude が整理して書き込み、ページにすぐ反映されます。手順は `skills/claude-matome/SKILL.md` のスキルにまとめてあります。
+と頼むと、Claude が整理して書き込み、ページにすぐ反映されます。手順は `skills/matome-log/SKILL.md` のスキルにまとめてあります。
 
 ## ファイル
 
 | ファイル | 内容 |
 | --- | --- |
 | `index.html` | アプリ本体（1ファイル完結） |
-| `skills/claude-matome/SKILL.md` | 「まとめ帳に記録して」で動くスキル |
+| `skills/matome-log/SKILL.md` | 「まとめ帳に記録して」で動くスキル |
 
 ## 補足
 

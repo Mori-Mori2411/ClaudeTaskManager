@@ -1,5 +1,5 @@
 ---
-name: claude-matome
+name: matome-log
 description: 「まとめ帳に記録」「まとめ帳に入れて」「タスクマネージャーに追加」などと頼まれたとき、会話中の要件定義・進捗・設計・決定事項を Claude まとめ帳（ClaudeTaskManager）のデータベースに書き込む。
 ---
 
