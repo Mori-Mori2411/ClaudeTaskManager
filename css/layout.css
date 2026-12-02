@@ -1,0 +1,28 @@
+/* レイアウト: 上部バー・進捗の帯・2列の配置・画面幅ごとの調整 */
+.band{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--sea);padding-block:12px}
+.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.top h1{font-size:20px;font-weight:800;margin:0;letter-spacing:-.01em;white-space:nowrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;flex:1;padding:2px}
+.tab{flex:none;border:1px solid transparent;background:transparent;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.tab[aria-current=true]{background:var(--pan);border-color:var(--line);font-weight:700}
+.hero{background:var(--sea);padding-block:8px 28px;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:end}
+.pname{font-size:clamp(30px,4.4vw,46px);font-weight:800;line-height:1.1;letter-spacing:-.02em;border:0;background:transparent;width:100%;padding:4px 0;border-bottom:2px dashed transparent}
+.pname:hover,.pname:focus{border-bottom-color:var(--line);outline:none}
+.pgoal{width:100%;border:0;background:transparent;font-size:17px;padding:4px 0;color:var(--ink)}
+.pgoal:focus{outline:none;border-bottom:1px solid var(--line)}
+.meta{color:var(--mute);font-size:14px;margin:6px 0 0}
+.big{font-size:clamp(48px,7vw,76px);font-weight:800;line-height:1;color:var(--mag);font-variant-numeric:tabular-nums}
+.big small{font-size:.35em;color:var(--ink);font-weight:600;margin-left:8px}
+.bar{height:14px;background:var(--pan);border-radius:7px;overflow:hidden;margin:12px 0 10px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--mag);width:0;transition:width .6s ease}
+.counts{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+.counts b{font-size:20px;font-weight:800;margin-right:4px}
+main.grid{padding-block:28px 40px}
+main .wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px}
+.col{display:flex;flex-direction:column;gap:20px}
+.ledgers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:900px){main .wrap,.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ledgers{grid-template-columns:minmax(0,1fr)}.top h1{font-size:18px}}

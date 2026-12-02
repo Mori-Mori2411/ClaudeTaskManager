@@ -23,12 +23,27 @@ Claude と作っているものの **要件定義・進捗・設計・決定事�
 
 ## ファイル
 
-| ファイル | 内容 |
-| --- | --- |
-| `index.html` | アプリ本体（HTML） |
-| `css/style.css` | スタイル |
-| `js/app.js` | 動作（保存・同期・取り込み処理） |
-| `skills/matome-log/SKILL.md` | 「まとめ帳に記録して」で動くスキル |
+```
+ClaudeTaskManager/
+├── index.html          画面の骨組み
+├── css/
+│   ├── base.css        色の変数・リセット・ボタン
+│   ├── layout.css      上部バー・進捗の帯・2列の配置
+│   ├── cards.css       要件・タスク・決定・課題の一覧
+│   ├── intake.css      取り込み欄
+│   ├── timeline.css    経緯のタイムライン
+│   └── dialog.css      ダイアログ・フッター
+├── js/
+│   ├── util.js         共通の道具・状態・項目の集計
+│   ├── store.js        データベース/ブラウザへの保存と読み込み
+│   ├── render.js       画面の描画
+│   ├── parse.js        Claudeの出力の振り分け
+│   ├── actions.js      取り込み・チェック・追加などの操作
+│   ├── dialog.js       コピー・バックアップ・復元・削除
+│   └── main.js         起動処理
+├── skills/matome-log/SKILL.md   「まとめ帳に記録して」で動くスキル
+└── CLAUDE.md           このリポジトリでの作業ルール
+```
 
 ## 補足
 

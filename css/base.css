@@ -1,0 +1,20 @@
+/* VOICE work tool: calm, exact, dense but airy
+   IDEA a survey map of the project: requirements as land, progress as the magenta route
+   PICTURE the project's overview itself: big progress readout + four ledgers + route-style timeline
+   COLOUR land #fbfbf2, sea #bfe3ee bands, ink #13242e, contour brown for requirements, magenta for progress
+   TYPE Overpass 800 for figures and titles, Noto Sans JP for text
+   LAYOUT laptop: top bar, progress band, ledgers left 3/5 + intake & route right 2/5; phone: stacked, overview first */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e4edf0);--sea:light-dark(#bfe3ee,#123341);--seaD:light-dark(#1f7a99,#6cc4e0);--br:light-dark(#a8551b,#e39459);--mag:light-dark(#d6127e,#ff5aae);--pan:light-dark(#ffffff,#112a35);--line:light-dark(#13242e26,#e4edf026);--mute:light-dark(#4d5f68,#9fb2ba)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+[hidden]{display:none!important}
+li.empty::before{display:none!important}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Overpass","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+button,input,select,textarea{font:inherit;color:inherit}
+.btn{border:1px solid var(--ink);background:transparent;border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.sm{min-height:36px;padding:5px 10px;font-size:14px;border-color:var(--line)}
+.btn:hover{border-color:var(--mag)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}

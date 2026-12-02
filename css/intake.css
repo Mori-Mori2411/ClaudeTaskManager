@@ -1,0 +1,6 @@
+/* 取り込み欄: 貼り付け欄・種類の選択・状態表示 */
+textarea{width:100%;min-height:170px;border:1px solid var(--line);border-radius:8px;padding:10px;background:transparent;font-size:15px;resize:vertical}
+select{border:1px solid var(--line);border-radius:8px;padding:8px;min-height:44px;background:var(--pan);font-size:16px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.row label{display:flex;gap:6px;align-items:center;font-size:14px}
+.status{font-size:14px;color:var(--mute);margin:8px 0 0;min-height:1.4em}
